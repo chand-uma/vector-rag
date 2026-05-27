@@ -69,8 +69,7 @@ pnpm install
 1. Create a free project at [supabase.com](https://supabase.com)
 2. Open **SQL Editor** → **New query**
 3. Paste and run the contents of [`supabase/setup.sql`](./supabase/setup.sql)
-user: vector
-pwd: ddgQkL0D39iOo70y
+
 
 This creates:
 - `documents` table with `VECTOR(1536)` column
