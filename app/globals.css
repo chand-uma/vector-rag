@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --scrollbar-thumb: #2e3347;
+  --scrollbar-track: transparent;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0f1117;
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4460;
+}
+
+/* Prose for message content */
+.prose-rag {
+  @apply leading-7 text-slate-200;
+}
+.prose-rag p {
+  @apply mb-3 last:mb-0;
+}
+.prose-rag ul {
+  @apply list-disc pl-5 mb-3 space-y-1;
+}
+.prose-rag ol {
+  @apply list-decimal pl-5 mb-3 space-y-1;
+}
+.prose-rag code {
+  @apply font-mono text-sm bg-surface-overlay px-1.5 py-0.5 rounded text-indigo-300;
+}
+.prose-rag pre {
+  @apply font-mono text-sm bg-surface-overlay rounded-lg p-4 mb-3 overflow-x-auto;
+}
+.prose-rag pre code {
+  @apply bg-transparent px-0 py-0 text-slate-200;
+}
+.prose-rag strong {
+  @apply text-white font-semibold;
+}
+.prose-rag h1, .prose-rag h2, .prose-rag h3 {
+  @apply font-semibold text-white mb-2 mt-4 first:mt-0;
+}
+.prose-rag a {
+  @apply text-indigo-400 hover:text-indigo-300 underline underline-offset-2;
+}
+.prose-rag blockquote {
+  @apply border-l-2 border-indigo-500 pl-4 italic text-slate-400 mb-3;
+}
+
+/* Input glow on focus */
+.input-glow:focus {
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.4), 0 0 20px rgba(99, 102, 241, 0.1);
+}
